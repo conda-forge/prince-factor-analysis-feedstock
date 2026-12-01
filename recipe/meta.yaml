@@ -1,5 +1,5 @@
 {% set name = "prince" %}
-{% set version = "0.23.1" %}
+{% set version = "0.24.0" %}
 
 package:
   name: {{ name|lower }}-factor-analysis
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 261e26239ea29d204df1bf167bdf7755af5982395f8fa82ddad0a371e6d10ad8
+  sha256: 8c74b4046004e07c76f4c4577821df433308495f42bd93b3117b90a3e61c3ebd
 
 build:
   noarch: python
